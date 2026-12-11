@@ -1,0 +1,7 @@
+Ali: ali@example.com, 09123456789
+Sara: sara.test@gmail.com, +989123456789
+Office: 021-12345678
+Invalid email: ali@@test
+Invalid phone: 0912345
+Meeting: 8:00
+Year: 2015
