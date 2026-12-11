@@ -19,9 +19,8 @@ Author
 
 Aysel Ahmadi
 
-GitHub: Aysel-Ahmadi (https://search.eitaa.com/?url=https://github.com/Aysel-Ahmadi)
-
+GitHub: Aysel-Ahmadi GitHub: Aysel-Ahmadi (https://github.com/Aysel-Ahmadi)
 Project Repository
 
 Contact Info Extractor 
-(https://search.eitaa.com/?url=https://github.com/Aysel-Ahmadi/Contact_Info_Extractor)
+Contact Info Extractor (https://github.com/Aysel-Ahmadi/Contact_Info_Extractor)
